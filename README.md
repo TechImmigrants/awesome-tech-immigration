@@ -43,6 +43,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
 - [Harvard Resume Guide (PDF)](https://hwpi.harvard.edu/files/ocs/files/hes-resume-cover-letter-guide.pdf) — solid fundamentals
 - [The Tech Resume Inside Out](https://thetechresume.com/) — specifically for software engineers
 - [FlowCV](https://flowcv.io/) — free ATS-friendly resume builder
+- [CareerBoom](https://careerboom.ai) — AI career agent for job search, ATS resumes, cover letters, and applications with approval
 - [Resume Worded](https://resumeworded.com/) — AI-powered resume scoring
 - [Overleaf CV Templates](https://www.overleaf.com/gallery/tagged/cv) — LaTeX templates for academic/tech CVs
 - [Jake's Resume Template](https://github.com/jakegut/resume) — popular single-page LaTeX template
