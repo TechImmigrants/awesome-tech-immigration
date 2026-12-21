@@ -196,7 +196,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
 | H-1B | USA | Employer sponsorship + lottery |
 | Express Entry | Canada | Points-based (age, education, experience, language) |
 | Global Talent Visa | UK | Exceptional talent in tech/science |
-| O-1 | USA | Extraordinary ability |
+| O-1 | USA | Extraordinary ability · [Event records worksheet (fictional example)](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/blob/main/o1-events-en.md) |
 | Startup Visa | Canada, UK, NL | Viable startup + endorsement |
 
 ---
