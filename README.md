@@ -164,6 +164,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
   - [Express Entry (Official)](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html)
   - [NOC Code Finder](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html)
   - [WES Credential Evaluation](https://www.wes.org/ca/)
+  - [Express Entry CRS Calculator](https://github.com/canaone-ca/express-entry-crs-calculator) — open-source, runs in the browser, 2026 rules (EN/RU)
 
 ### 🇦🇹 Austria
 
