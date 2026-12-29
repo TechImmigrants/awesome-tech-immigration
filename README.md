@@ -110,6 +110,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
 | [AngelList / Wellfound](https://wellfound.com/) | Startup jobs, filter by visa sponsorship | Global |
 | [LinkedIn](https://linkedin.com/jobs) | Use filter: "Visa sponsorship" | Global |
 | [Who is Hiring?](https://github.com/poteto/hiring-without-whiteboards) | Companies that don't whiteboard | Global |
+| [Dutch Sponsor Jobs](https://listingrail.com/jobs/netherlands/) | Netherlands IND-recognised sponsor jobs with 2026 Kennismigrant salary-threshold badges for each age band | Netherlands |
 
 ---
 
@@ -145,6 +146,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
 - **Resources:**
   - [IND — Highly Skilled Migrant](https://ind.nl/en/residence-permits/work/highly-skilled-migrant)
   - [Dutch 30% Ruling Explained](https://www.iamsterdam.com/en/living/take-care-of-official-matters/highly-skilled-migrants/thirty-percent-ruling)
+  - [Dutch Sponsor Jobs Board](https://listingrail.com/jobs/netherlands/) — IND-recognised sponsor jobs with 2026 Kennismigrant salary badges for each age band
 
 ### 🇸🇪 Sweden
 
