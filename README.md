@@ -230,6 +230,7 @@ Built by the [Tech Immigrants](https://github.com/TechImmigrants) community — 
 - [Wise (TransferWise)](https://wise.com/) — international money transfers at real exchange rate
 - [Revolut](https://www.revolut.com/) — multi-currency banking
 - [Expatistan](https://www.expatistan.com/cost-of-living) — cost of living comparison
+- [CatCasa](https://jason-shen2.github.io/catcasa-rental-data/first-pay/) — calculate how much cash to set aside for rent and deposits before your first paycheck
 
 ### After You Arrive
 - [Meetup.com](https://www.meetup.com/) — find local tech meetups
